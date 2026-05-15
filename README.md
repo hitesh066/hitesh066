@@ -17,40 +17,7 @@
 
 ---
 
-## 🛠️ Tech Stack
 
-### 💻 Frontend
-React • Next.js • TailwindCSS • Alpine.js • Redux • Vite
-
-### ⚙️ Backend
-.NET (ASP.NET Core) • Node.js • AdonisJS • FastAPI • JWT
-
-### ☁️ Cloud & DevOps
-Docker • Kubernetes • Terraform • Azure • AWS • Cloudflare • GitHub Actions • Nginx
-
-### 🗄️ Databases
-PostgreSQL • MongoDB • Redis • MySQL • Supabase
-
-### 🔧 Tools
-Git • GitHub • Postman • Swagger • ESLint • Prettier • SonarQube
-
----
-
-## 📌 Current Focus
-- Building scalable full-stack SaaS applications
-- Improving DevOps and cloud deployment skills
-- Learning system design & microservices architecture
-
----
-
-## 📈 Goals
-- Become a strong Cloud + Full Stack Engineer
-- Contribute to large-scale open-source projects
-- Build production-ready SaaS products
-
----
-
-⭐ “Code. Deploy. Scale. Repeat.”
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=hitesh066&theme=radical&no-frame=false&no-bg=true&margin-w=4)
