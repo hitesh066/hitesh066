@@ -1,16 +1,56 @@
-# 💫 Hi 👋, I'm Imran Alam
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+# 💫 Hi 👋, I'm Hitesh Chowdhary
 
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+**A passionate Full Stack & Cloud / DevOps Engineer from India 🇮🇳**
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+📩 Email: hiteshe297@email.com
+
+---
+
+## 🚀 About Me
+- 🔭 I’m currently working on: Full-stack & cloud-based web applications
+- 🌱 I’m currently learning: DevOps, System Design, and Scalable Backend Architectures
+- 👯 I’m looking to collaborate on: Open-source projects, SaaS apps, and cloud-native systems
+- 🤔 I’m looking for help with: Advanced distributed systems & production-grade deployments
+- 💬 Ask me about: .NET, Node.js, AdonisJS, React, Docker, and Cloud
+- 📫 How to reach me: Email or GitHub messages
+- ⚡ Fun fact: I enjoy building scalable systems and automating everything I can
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Frontend
+React • Next.js • TailwindCSS • Alpine.js • Redux • Vite
+
+### ⚙️ Backend
+.NET (ASP.NET Core) • Node.js • AdonisJS • FastAPI • JWT
+
+### ☁️ Cloud & DevOps
+Docker • Kubernetes • Terraform • Azure • AWS • Cloudflare • GitHub Actions • Nginx
+
+### 🗄️ Databases
+PostgreSQL • MongoDB • Redis • MySQL • Supabase
+
+### 🔧 Tools
+Git • GitHub • Postman • Swagger • ESLint • Prettier • SonarQube
+
+---
+
+## 📌 Current Focus
+- Building scalable full-stack SaaS applications
+- Improving DevOps and cloud deployment skills
+- Learning system design & microservices architecture
+
+---
+
+## 📈 Goals
+- Become a strong Cloud + Full Stack Engineer
+- Contribute to large-scale open-source projects
+- Build production-ready SaaS products
+
+---
+
+⭐ “Code. Deploy. Scale. Repeat.”
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=hitesh066&theme=radical&no-frame=false&no-bg=true&margin-w=4)
